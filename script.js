@@ -4,7 +4,7 @@ const config = {
     distro: "cometxOS (rolling)",
     kernel: "6.19-stable",
     uptime: "a few years",
-    likes: "systems, game theory, psychology, poker, journaling."
+    likes: "systems, game theory, evopsych, poker, journaling."
 };
 
 const _0x1a2b = "aHR0cHM6Ly9kaXNjb3JkLmNvbS9hcGkvd2ViaG9va3MvMTQ2NzkwMzI0MTA1MTMwODE5Mi9PM2NLeHlkeWNSVDVvZXM1VjBmYXZ1dTFQV0U1SkpwMGc4RXBsRG93TmFyOGt5ZGhMUE1oTzhVTnNDQTRWbTJzOG03SA==";
